@@ -18,6 +18,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 As a | I want to | So that
 -- | -- | --
 User | Generate a Jira   ticket | Someone can be   assigned the task of getting a new certificate
+User | Generate a GitHub Issue | Someone can be assigned the task of getting a new certificate
 
 
 
