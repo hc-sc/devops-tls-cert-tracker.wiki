@@ -11,8 +11,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <body lang=en-CA style='font-family:Calibri;font-size:11.0pt'>
 <!--StartFragment-->
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>Epics - Lists</p>
-
 <div style='direction:ltr'>
 
 
