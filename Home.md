@@ -1,5 +1,7 @@
 We're trying to solve the following problem: sometimes a person or team will forget to renew their TLS certificate, and this will stop people from using their site.
 
+Our solution is to show certificate information in one location.
+
 ## Who would use this application?
 
 
