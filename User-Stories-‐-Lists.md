@@ -17,8 +17,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 As a | I want to | So that
 -- | -- | --
-User | View a certificate | Certificates can   be checked
-User | View certificate   expiry dates | Certificates can   be renewed on time
+User | View a certificate | certificates data can be checked
+User | View certificate   expiry dates | I can know when they must be renewed
 User | View a list of SSL   certificates | A group of pages   can be viewed
 User | Add a site to a   customizable list | The list can be   changed
 User | Remove a site from   a customizable list | The list can be   changed
