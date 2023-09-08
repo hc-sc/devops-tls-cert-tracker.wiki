@@ -1,8 +1,27 @@
-We're trying to solve the following problem: sometimes a person or team will forget to renew their TLS certificate, and this will stop people from using their site.
+### Problem:
 
-Our solution is to show certificate information in one location.
+A person or team forgets to renew their TLS certificate, this results in people being unable to use their product because the certificate has expired.
 
-## Who would use this application?
+### Who would use this application?
+
+Website admins, product managers, IT admin, DevOps teams
+
+### What does it have to look like? How do they use it?
+
+
+
+
+
+
+
+
+
+### Our solution:
+
+1. Show certificate information from many products in one location.
+2. Automate reminders based on this information.
+
+
 
 
 ## Important Links
