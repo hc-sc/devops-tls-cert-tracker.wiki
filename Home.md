@@ -1,11 +1,5 @@
 We're trying to solve the following problem: sometimes a person or team will forget to renew their TLS certificate, and this will stop people from using their site.
 
-## How do we solve this problem?
-
-1. Collect certificate information.
-2. Display information from certificates.
-3. Remind the user that certificates are expiring.
-
 ## Who would use this application?
 
 
