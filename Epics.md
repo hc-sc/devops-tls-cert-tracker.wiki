@@ -1,5 +1,5 @@
 [Accounts](https://github.com/hc-sc/devops-tls-cert-tracker/wiki/User-Stories-%E2%80%90-Accounts)
 
-Lists
+[Lists](https://github.com/hc-sc/devops-tls-cert-tracker/wiki/User-Stories-%E2%80%90-Lists)
 
 Jira Integration
