@@ -5,7 +5,7 @@ As a developer, I want to choose the technology stack for the project, including
 0.1.2 Research and select a frontend technology stack (e.g., React, Angular, Vue.js). 
 0.1.3 Set up the chosen backend framework and libraries. 
 0.1.4 Set up the chosen frontend framework and libraries.
-## User Story 0.2
+## User Story 0.2 
 As a developer, I want to create a basic project structure and initialize the necessary files and directories, so that I can organize the codebase effectively.
 ### Subtasks: 
 0.2.1 Create a directory structure for the project (e.g., src, config, static). 
