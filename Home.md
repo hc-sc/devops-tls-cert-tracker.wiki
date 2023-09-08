@@ -1,5 +1,3 @@
-Welcome to the devops-tls-cert-tracker wiki!
-
 We're trying to solve the following problem: sometimes a person or team will forget to renew their TLS certificate, and this will stop people from using their site.
 
 ## How do we solve this problem?
