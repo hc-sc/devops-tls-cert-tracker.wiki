@@ -3,7 +3,8 @@ As a developer, I want to choose the technology stack for the project, including
 
 Subtasks:
  
-- 0.1.1 Research and select a backend technology stack (e.g., Spring Boot, Node.js).
+0.1.1 Research and select a backend technology stack (e.g., Spring Boot, Node.js).
+
 - 0.1.2 Research and select a frontend technology stack (e.g., React, Angular, Vue.js). 
 - 0.1.3 Set up the chosen backend framework and libraries. 
 - 0.1.4 Set up the chosen frontend framework and libraries.
@@ -12,9 +13,9 @@ As a developer, I want to create a basic project structure and initialize the ne
 
 Subtasks: 
 
-- 0.2.1 Create a directory structure for the project (e.g., src, config, static). 
-- 0.2.2 Initialize the configuration files (e.g., application.properties, package.json). 
-- 0.2.3 Create placeholder files for the main application class and frontend entry point.
+0.2.1 Create a directory structure for the project (e.g., src, config, static).</br>
+0.2.2 Initialize the configuration files (e.g., application.properties, package.json).</br>
+0.2.3 Create placeholder files for the main application class and frontend entry point.</br>
 ## User Story 0.3
 As a developer, I want to manage project dependencies effectively so that I can use external libraries and frameworks seamlessly in my development work.
 
