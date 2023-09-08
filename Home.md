@@ -2,8 +2,8 @@ We're trying to solve the following problem: sometimes a person or team will for
 
 ## How do we solve this problem?
 
-1. Collect information from sites that are being maintained.
-2. Display information for certificates.
+1. Collect certificate information.
+2. Display information from certificates.
 3. Remind the user that certificates are expiring.
 
 ## Who would use this application?
