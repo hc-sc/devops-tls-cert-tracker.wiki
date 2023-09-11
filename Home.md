@@ -1,6 +1,6 @@
 ### Problem:
 
-A person or team forgets to renew their TLS certificate, this results in people being unable to use their product because the certificate has expired.
+A person or team forgets to renew their TLS certificate. This results in people being unable to use their product because the certificate has expired.
 
 ### Who would use this application?
 
