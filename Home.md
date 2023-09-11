@@ -8,6 +8,10 @@ Website admins, product managers, IT admin, DevOps teams
 
 ### What does it have to look like? How do they use it?
 
+Webportal with a modifiable list of urls. Each row displays information from the respective certificate.
+
+As a user, they want to add a site to a list of urls, so that they can see certificate info about that site.
+
 
 
 
