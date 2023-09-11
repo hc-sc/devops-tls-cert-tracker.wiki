@@ -1,16 +1,3 @@
-### Problem:
-
-A person or team forgets to renew their TLS certificate. This results in people being unable to use their product because the certificate has expired.
-
-### Who would use this application?
-
-Website admins, product managers, IT admin, DevOps teams
-
-### What does it have to look like? How do they use it?
-
-Webportal with a modifiable list of urls. Each row displays information from the respective certificate.
-
-
 
 ## Important Links
 
