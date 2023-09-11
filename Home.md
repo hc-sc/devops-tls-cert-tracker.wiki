@@ -10,8 +10,6 @@ Website admins, product managers, IT admin, DevOps teams
 
 Webportal with a modifiable list of urls. Each row displays information from the respective certificate.
 
-As a user, they want to add a site to a list of urls, so that they can see certificate info about that site.
-
 
 
 
